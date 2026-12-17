@@ -1,0 +1,8 @@
+extends: substitution
+message: "Use '%s' instead of '%s'. The product name is one word."
+level: error
+ignorecase: false
+swap:
+  'Bright Wave': Brightwave
+  'BrightWave': Brightwave
+  'Bright wave': Brightwave
