@@ -1,0 +1,11 @@
+extends: existence
+message: "Cut the filler word '%s'. Plain instructions read faster."
+level: warning
+ignorecase: true
+tokens:
+  - simply
+  - just
+  - easily
+  - obviously
+  - basically
+  - please
