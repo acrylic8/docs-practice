@@ -1,0 +1,9 @@
+Brightwave (a made-up product, for practice only)
+
+Features
+- Shared daily to-do lists for small teams
+- Invite teammates by email
+- Refresh a list so every teammate sees the latest changes
+- Simple list names, such as "Monday tasks"
+
+This folder stands in for the product. In a real project, the product's code would live here, and the help pages would live in the docs folder beside it.
