@@ -5,7 +5,7 @@ sidebar_position: 1
 
 # Welcome to Brightwave
 
-Brightwave is a made-up app that helps small teams share a daily to-do list. This site is a practice site, so every product detail here is invented.
+Brightwave is a made-up app that helps small teams share one  daily to-do list. This site is a practice site, so every product detail here is invented.
 
 Start with these three pages:
 
